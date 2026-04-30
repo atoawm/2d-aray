@@ -8,4 +8,12 @@
 -2
 */
 
-int det[2][2] = {{1, 2}, {3, 4}};
+#include <iostream>
+using namespace std;
+int main(){
+    int det[2][2] = {{1, 2}, {3, 4}};
+    cout<<(det[0][0]*det[1][1])-(det[0][1]*det[1][0]);
+
+return 0;
+}
+

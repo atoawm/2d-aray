@@ -23,5 +23,22 @@ Index out of range
 #output
 Index out of range
 */
+#include <iostream>
+using namespace std;
+int main(){
+    int arr[2][5] = {{1, 2, 3, 4, 5}, {6, 7, 8, 9, 0}};
+    int a;
+    int b;
+    cin>>a;
+    cin>>b;
+    if((a>-1 and a<2) and (b>-1 and b<5)){
+        cout<<arr[a][b];
+    }else{
+        cout<<"Index out of range";
+    }
+    
 
-int arr[2][5] = {{1, 2, 3, 4, 5}, {6, 7, 8, 9, 0}};
+    
+
+return 0;
+}
